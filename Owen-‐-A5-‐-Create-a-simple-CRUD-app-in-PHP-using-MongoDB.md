@@ -39,6 +39,7 @@ This wiki documents the testing process using **Postman**, including the request
   "age": 21,
   "grade": "IV"
 }
+```
 
 ### 4️⃣ Delete Student (DELETE)
 
@@ -53,3 +54,4 @@ This wiki documents the testing process using **Postman**, including the request
   "age": 21,
   "grade": "IV"
 }
+```
