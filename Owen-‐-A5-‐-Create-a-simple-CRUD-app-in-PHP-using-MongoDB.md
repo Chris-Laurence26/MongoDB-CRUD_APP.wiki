@@ -19,6 +19,7 @@ This wiki documents the testing process using **Postman**, including the request
   "age": 21,
   "grade": "IV"
 }
+```
 
 ### 2️⃣ Read All Students (GET)
 
